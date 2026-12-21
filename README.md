@@ -21,7 +21,57 @@
   <img height="240" alt="Darrian's core stack" src="./assets/core-stack.svg" />
 </p>
 
-## Showcase: RoomCall
+## Project Showcase
+
+<p align="center">
+  <a href="#gameledger">GameLedger</a> &nbsp; • &nbsp;
+  <a href="#audio-calibration-mcp">Audio Calibration MCP</a> &nbsp; • &nbsp;
+  <a href="#roomcall">RoomCall</a>
+</p>
+
+### GameLedger
+
+<p align="center">
+  <strong>Your gaming history across PC and consoles, together in Home Assistant.</strong><br />
+  See what you played this week, compare achievements with friends, and turn a year of sessions into a shareable Wrapped recap.
+</p>
+
+<p align="center">
+  <strong><a href="https://daredoole.github.io/GameLedger/demo/">Try the live demo</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/daredoole/GameLedger">Source code</a> &nbsp; · &nbsp;
+  <a href="https://github.com/daredoole/GameLedger#set-up-about-two-minutes">Setup guide</a>
+</p>
+
+<p align="center">
+  <a href="https://daredoole.github.io/GameLedger/demo/"><img src="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp" width="760" alt="GameLedger Home showing recent games, achievement unlocks and personalized picks" /></a><br />
+  <sub>The demo uses fictional play history. No Home Assistant setup required.</sub>
+</p>
+
+- **One library across platforms.** Browse Steam, Xbox, PlayStation, Epic Games, Nintendo Switch, GOG, RetroAchievements and local PC games.
+- **Only have 30 minutes?** GameLedger uses your past session lengths to suggest games that fit the time you have.
+
+### Audio Calibration MCP
+
+<p align="center">
+  <strong>Measure your speakers, tune the EQ, then measure again.</strong><br />
+  This local MCP server connects Codex, Claude Code or Cursor to Room EQ Wizard (REW) for speaker, room and car audio calibration.
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/daredoole/audio-calibration-mcp/blob/main/docs/measured-results.md">Explore the measurements</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/daredoole/audio-calibration-mcp">Source code</a> &nbsp; · &nbsp;
+  <a href="https://github.com/daredoole/audio-calibration-mcp#install">Install guide</a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/daredoole/audio-calibration-mcp/blob/main/docs/measured-results.md"><img src="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg" width="760" alt="Measured laptop speaker response with factory settings in amber and a cut-only JamesDSP preset in cyan" /></a><br />
+  <sub>Four REW sweeps per setting, averaged. Amber shows the factory response. Cyan shows the JamesDSP preset.</sub>
+</p>
+
+- **Find where to adjust.** Analyze how the speakers and subwoofer combine around the crossover before choosing EQ filters.
+- **Check the result.** Apply a preset with JamesDSP or CamillaDSP, then run another sweep to see what changed.
+
+### RoomCall
 
 <p align="center">
   <a href="https://github.com/daredoole/RoomCall"><img src="https://raw.githubusercontent.com/daredoole/RoomCall/main/docs/assets/logo.png" alt="RoomCall logo" width="72" /></a>
@@ -66,7 +116,6 @@ These are some of the projects I've put the most work into: practical tools for 
 
 | Project | What it does |
 | --- | --- |
-| [audio-calibration-mcp](https://github.com/daredoole/audio-calibration-mcp) | Cross-platform MCP server for REW measurements and speaker, room, and car calibration, with conservative EQ, JamesDSP and CamillaDSP workflows, and measured verification. |
 | [airplay-esp32](https://github.com/daredoole/airplay-esp32) | AirPlay 2 receiver for ESP32-S3 and PCM5102A, with per-channel parametric EQ, REW import, Audio Calibration MCP, a web UI, MQTT, and Home Assistant integration. Fork of [rbouteiller/airplay-esp32](https://github.com/rbouteiller/airplay-esp32). |
 | [spatial-presence](https://github.com/daredoole/spatial-presence) | Local-first Home Assistant floorplan editor and live presence map that brings multiple mmWave radars into one view. |
 
@@ -89,5 +138,3 @@ These are some of the projects I've put the most work into: practical tools for 
     <img alt="Car Instagram" src="https://img.shields.io/badge/@vwaudigroup-E4405F?style=flat&logo=instagram&logoColor=white" />
   </a>
 </p>
-
-

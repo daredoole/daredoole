@@ -26,7 +26,8 @@
 <p align="center">
   <a href="#gameledger">GameLedger</a> &nbsp; • &nbsp;
   <a href="#audio-calibration-mcp">Audio Calibration MCP</a> &nbsp; • &nbsp;
-  <a href="#roomcall">RoomCall</a>
+  <a href="#roomcall">RoomCall</a> &nbsp; • &nbsp;
+  <a href="#scrollback">Scrollback</a>
 </p>
 
 ### GameLedger
@@ -100,6 +101,32 @@
 - **Talk, Type, or Ask**: live voice, text-to-speech, or a question answered from an Assist satellite, with replies aimed back at the caller.
 - **Announcements and tasks**: scheduled or triggered announcements that keep reminding until someone confirms the chore is done.
 - **Quiet hours, Do Not Disturb, doorbell answering, and call history with transcripts**, plus a sideloadable native iOS app and Siri Shortcuts.
+
+### Scrollback
+
+<p align="center">
+  <strong>Your year in TikTok and Instagram Reels.</strong><br />
+  Turn your data exports into a personal recap of when you scrolled, who you watched most, and which video you kept coming back to.
+</p>
+
+<p align="center">
+  <strong><a href="https://daredoole.github.io/scrollback/">Open Scrollback</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/daredoole/scrollback">Source code</a> &nbsp; · &nbsp;
+  <a href="https://github.com/daredoole/scrollback#get-your-data">Get your data</a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/daredoole/scrollback/main/docs/screenshots/slide-watched.jpg" width="180" alt="Total videos watched" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/daredoole/scrollback/main/docs/screenshots/slide-hour.jpg" width="180" alt="Most active hour" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/daredoole/scrollback/main/docs/screenshots/slide-persona.jpg" width="180" alt="Scroll personality" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/daredoole/scrollback/main/docs/screenshots/slide-summary.jpg" width="180" alt="Shareable recap card" />
+</p>
+
+- **Explore privately.** Try the demo or open one or both exports. Your files stay in your browser.
+- **Choose what to share.** Pick the stats for your recap card or save your story as a 25-second video.
 
 ## Tools I'm Proud Of
 

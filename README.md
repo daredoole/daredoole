@@ -18,7 +18,7 @@ I work in business intelligence and data engineering: SQL, LookML, backend logic
 
 ## GameLedger
 
-<a href="https://daredoole.github.io/GameLedger/demo/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp"/><img src="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp" alt="GameLedger's home screen with recent games, weekly hours and achievements, using fictional data" width="100%" /></picture></a>
+<a href="https://daredoole.github.io/GameLedger/demo/"><img src="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp" alt="GameLedger's home screen with recent games, weekly hours and achievements, using fictional data" width="100%" /></a>
 
 Tracks your playtime across Steam, Xbox, PlayStation, Switch and more, without counting the same hours twice. Runs in Home Assistant.
 
@@ -26,7 +26,7 @@ Tracks your playtime across Steam, Xbox, PlayStation, Switch and more, without c
 
 ## Audio Calibration MCP
 
-<a href="https://daredoole.github.io/projects/audio-calibration/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg"/><img src="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg" alt="My laptop speakers measured before and after correction, four sweeps each" width="100%" /></picture></a>
+<a href="https://daredoole.github.io/projects/audio-calibration/"><img src="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg" alt="My laptop speakers measured before and after correction, four sweeps each" width="100%" /></a>
 
 Lets an AI assistant measure and correct your speakers, then check the result. The graph is my laptop before and after.
 

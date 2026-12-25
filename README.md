@@ -1,3 +1,8 @@
+<p align="center">
+  <a href="https://github.com/daredoole?tab=repositories"><img src="https://github-readme-stats-vercel-liard.vercel.app/api?username=daredoole&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged,prs_merged_percentage,stars_given&amp;hide_rank=true&amp;card_width=390&amp;custom_title=GitHub%20Stats&amp;bg_color=25,0B1428,162948&amp;border_color=344D70&amp;border_radius=14&amp;title_color=7BE6DC&amp;text_color=E0EBFF&amp;icon_color=91AAFF&amp;disable_animations=true&amp;number_format=long" alt="Darrian’s GitHub stats including commits, pull requests, merge rate, stars and issues" width="390" /></a>
+  <a href="https://daredoole.github.io/"><img src="./assets/core-stack.svg" alt="Core stack — SQL, LookML, Python, BI, QA, VW/Audi retrofits, Linux and diagnostics" width="390" /></a>
+</p>
+
 # Darrian Poole
 
 I build data systems, software, and occasionally things that void warranties.

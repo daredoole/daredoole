@@ -1,9 +1,14 @@
-<p align="center">
-  <a href="https://github.com/daredoole?tab=repositories"><img src="https://github-readme-stats-vercel-liard.vercel.app/api?username=daredoole&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged,prs_merged_percentage,stars_given&amp;hide_rank=true&amp;card_width=390&amp;custom_title=GitHub%20Stats&amp;bg_color=25,0B1428,162948&amp;border_color=344D70&amp;border_radius=14&amp;title_color=7BE6DC&amp;text_color=E0EBFF&amp;icon_color=91AAFF&amp;disable_animations=true&amp;number_format=long" alt="Darrian’s GitHub stats including commits, pull requests, merge rate, stars and issues" width="390" /></a>
-  <a href="https://daredoole.github.io/"><img src="./assets/core-stack.svg" alt="Core stack — SQL, LookML, Python, BI, QA, VW/Audi retrofits, Linux and diagnostics" width="390" /></a>
-</p>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/day.svg" />
+    <img src="./assets/night.svg" width="100%" alt="Darrian Poole" />
+  </picture>
+</h1>
 
-# Darrian Poole
+<p align="center">
+  <a href="https://github.com/daredoole?tab=repositories"><picture><source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-vercel-liard.vercel.app/api?username=daredoole&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged%2Cprs_merged_percentage%2Cstars_given&amp;hide_rank=true&amp;card_width=390&amp;custom_title=GitHub%20Stats&amp;bg_color=25%2CF5FBFF%2CDCEBFF&amp;border_color=A9C6DF&amp;border_radius=14&amp;title_color=006D70&amp;text_color=162948&amp;icon_color=435CCA&amp;disable_animations=true&amp;number_format=long"/><img src="https://github-readme-stats-vercel-liard.vercel.app/api?username=daredoole&amp;show_icons=true&amp;include_all_commits=true&amp;show=prs_merged,prs_merged_percentage,stars_given&amp;hide_rank=true&amp;card_width=390&amp;custom_title=GitHub%20Stats&amp;bg_color=25,0B1428,162948&amp;border_color=344D70&amp;border_radius=14&amp;title_color=7BE6DC&amp;text_color=E0EBFF&amp;icon_color=91AAFF&amp;disable_animations=true&amp;number_format=long" alt="Darrian’s GitHub stats including commits, pull requests, merge rate, stars and issues" width="390" /></picture></a>
+  <a href="https://daredoole.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/core-stack-light.svg"/><img src="./assets/core-stack.svg" alt="Core stack — SQL, LookML, Python, BI, QA, VW/Audi retrofits, Linux and diagnostics" width="390" /></picture></a>
+</p>
 
 I build data systems, software, and occasionally things that void warranties.
 
@@ -13,7 +18,7 @@ I work in business intelligence and data engineering: SQL, LookML, backend logic
 
 ## GameLedger
 
-<a href="https://daredoole.github.io/GameLedger/demo/"><img src="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp" alt="GameLedger's home screen with recent games, weekly hours and achievements, using fictional data" width="100%" /></a>
+<a href="https://daredoole.github.io/GameLedger/demo/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp"/><img src="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp" alt="GameLedger's home screen with recent games, weekly hours and achievements, using fictional data" width="100%" /></picture></a>
 
 Tracks your playtime across Steam, Xbox, PlayStation, Switch and more, without counting the same hours twice. Runs in Home Assistant.
 
@@ -21,7 +26,7 @@ Tracks your playtime across Steam, Xbox, PlayStation, Switch and more, without c
 
 ## Audio Calibration MCP
 
-<a href="https://daredoole.github.io/projects/audio-calibration/"><img src="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg" alt="My laptop speakers measured before and after correction, four sweeps each" width="100%" /></a>
+<a href="https://daredoole.github.io/projects/audio-calibration/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg"/><img src="https://raw.githubusercontent.com/daredoole/audio-calibration-mcp/main/assets/laptop-before-after.svg" alt="My laptop speakers measured before and after correction, four sweeps each" width="100%" /></picture></a>
 
 Lets an AI assistant measure and correct your speakers, then check the result. The graph is my laptop before and after.
 

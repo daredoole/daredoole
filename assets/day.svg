@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 206" width="1000" height="206" role="img" aria-labelledby="name">
+<title id="name">Darrian Poole</title>
+<defs>
+  <clipPath id="frame"><rect width="1000" height="206" rx="18"/></clipPath>
+  <radialGradient id="sky" cx="76%" cy="70%" r="66%" gradientTransform="matrix(1 0 0 2.8 0 -1.26)">
+    <stop stop-color="#FFB797"/><stop offset=".48" stop-color="#B7D9FF"/><stop offset="1" stop-color="#E6F5FF"/>
+  </radialGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#FFFFE8"/><stop offset="1" stop-color="#FF9B50"/></linearGradient>
+  <linearGradient id="trace"><stop stop-color="#007777" stop-opacity=".1"/><stop offset=".62" stop-color="#007777"/><stop offset="1" stop-color="#102752" stop-opacity=".4"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="206" fill="url(#sky)"/>
+<g fill="#102752" opacity=".55">
+  <circle cx="517" cy="74" r="0.55"/>
+  <circle cx="809" cy="42" r="1.2"/>
+  <circle cx="266" cy="40" r="0.55"/>
+  <circle cx="596" cy="25" r="0.55"/>
+  <circle cx="861" cy="34" r="0.55"/>
+  <circle cx="493" cy="21" r="1.2"/>
+  <circle cx="790" cy="125" r="0.55"/>
+  <circle cx="496" cy="46" r="0.55"/>
+  <circle cx="722" cy="77" r="0.55"/>
+  <circle cx="551" cy="94" r="1.2"/>
+  <circle cx="815" cy="112" r="0.8"/>
+  <circle cx="661" cy="100" r="1.2"/>
+  <circle cx="259" cy="6" r="0.8"/>
+  <circle cx="306" cy="28" r="1.2"/>
+  <circle cx="986" cy="62" r="0.8"/>
+  <circle cx="825" cy="1" r="0.8"/>
+  <circle cx="126" cy="18" r="1.2"/>
+  <circle cx="715" cy="86" r="0.55"/>
+  <circle cx="925" cy="0" r="0.8"/>
+  <circle cx="823" cy="50" r="1.2"/>
+  <circle cx="805" cy="23" r="1.2"/>
+  <circle cx="894" cy="117" r="0.8"/>
+  <circle cx="976" cy="6" r="0.55"/>
+  <circle cx="532" cy="104" r="1.2"/>
+  <circle cx="495" cy="19" r="0.8"/>
+  <circle cx="837" cy="114" r="0.8"/>
+  <circle cx="626" cy="11" r="1.2"/>
+  <circle cx="651" cy="129" r="0.8"/>
+  <circle cx="680" cy="129" r="0.55"/>
+  <circle cx="193" cy="44" r="0.8"/>
+  <circle cx="696" cy="111" r="1.2"/>
+  <circle cx="909" cy="71" r="1.2"/>
+  <circle cx="732" cy="56" r="1.2"/>
+  <circle cx="400" cy="37" r="0.55"/>
+  <circle cx="254" cy="22" r="1.2"/>
+  <circle cx="826" cy="85" r="1.2"/>
+  <circle cx="499" cy="74" r="1.2"/>
+  <circle cx="934" cy="84" r="0.55"/>
+  <circle cx="987" cy="112" r="0.8"/>
+  <circle cx="603" cy="123" r="0.8"/>
+  <circle cx="967" cy="59" r="0.55"/>
+  <circle cx="826" cy="19" r="1.2"/>
+  <circle cx="602" cy="15" r="1.2"/>
+  <circle cx="881" cy="47" r="0.55"/>
+  <circle cx="294" cy="10" r="0.8"/>
+  <circle cx="717" cy="71" r="0.8"/>
+  <circle cx="960" cy="73" r="1.2"/>
+  <circle cx="41" cy="6" r="0.55"/>
+  <circle cx="930" cy="53" r="0.8"/>
+</g>
+<g fill="none" stroke="#FFFFE8" stroke-opacity=".32">
+  <circle cx="760" cy="105" r="80"/>
+  <circle cx="760" cy="105" r="101" stroke-dasharray="1 5"/>
+  <path d="M516 69l98-42m229 27 49-21"/>
+</g>
+<circle cx="760" cy="105" r="63" fill="url(#sun)"/>
+<path fill="#9B9CD9" d="M400 177 535 113 552 114 612 83 630 90 648 81 720 122 757 111 798 120 912 55 937 70 950 66 1000 90V206H400Z"/>
+<path fill="#557BCD" d="M360 193 506 140 537 147 596 107 612 111 632 100 665 123 680 119 739 151 810 120 829 122 865 101 881 108 960 72 1000 76V206H360Z"/>
+<path fill="#C1E3FA" d="M0 170 Q130 144 252 170 T495 157 T690 159 T865 135 T1010 104V210H0Z"/>
+<g fill="none" stroke="url(#trace)" stroke-width="1.25">
+  <path d="M0 170 Q130 144 252 170 T495 157 T690 159 T865 135 T1010 104"/>
+  <path d="M0 173 Q130 149 252 173 T495 161 T690 162 T865 140 T1010 111"/>
+  <path d="M0 176 Q130 154 252 176 T495 165 T690 165 T865 145 T1010 118"/>
+  <path d="M0 179 Q130 159 252 179 T495 169 T690 168 T865 150 T1010 125"/>
+  <path d="M0 182 Q130 164 252 182 T495 173 T690 171 T865 155 T1010 132"/>
+  <path d="M0 185 Q130 169 252 185 T495 177 T690 174 T865 160 T1010 139"/>
+  <path d="M0 188 Q130 174 252 188 T495 181 T690 177 T865 165 T1010 146"/>
+  <path d="M0 191 Q130 179 252 191 T495 185 T690 180 T865 170 T1010 153"/>
+  <path d="M0 194 Q130 184 252 194 T495 189 T690 183 T865 175 T1010 160"/>
+  <path d="M0 197 Q130 189 252 197 T495 193 T690 186 T865 180 T1010 167"/>
+  <path d="M0 200 Q130 194 252 200 T495 197 T690 189 T865 185 T1010 174"/>
+  <path d="M0 203 Q130 199 252 203 T495 201 T690 192 T865 190 T1010 181"/>
+  <path d="M0 206 Q130 204 252 206 T495 205 T690 195 T865 195 T1010 188"/>
+  <path d="M0 209 Q130 209 252 209 T495 209 T690 198 T865 200 T1010 195"/>
+  <path d="M0 212 Q130 214 252 212 T495 213 T690 201 T865 205 T1010 202"/>
+  <path d="M0 215 Q130 219 252 215 T495 217 T690 204 T865 210 T1010 209"/>
+</g>
+<text x="44" y="119" font-family="Segoe UI,Ubuntu,sans-serif" font-size="65" font-weight="700" letter-spacing="-2" fill="#102752">Darrian Poole</text>
+</g>
+</svg>

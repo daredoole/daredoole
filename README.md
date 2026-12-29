@@ -16,6 +16,16 @@ I work in business intelligence and data engineering: SQL, LookML, backend logic
 
 **[Portfolio](https://daredoole.github.io/)** | [My day job](https://daredoole.github.io/day-job/)
 
+<!-- marketplace:start -->
+
+## Home Assistant Marketplace
+
+My integrations have **729 downloads** across all releases, including updates and direct GitHub downloads.
+
+[RoomCall](https://github.com/daredoole/RoomCall/releases) **473** | [GameLedger](https://github.com/daredoole/GameLedger/releases) **202** | [PatchPanel](https://github.com/daredoole/PatchPanel/releases) **54**
+
+<!-- marketplace:end -->
+
 ## GameLedger
 
 <a href="https://daredoole.github.io/GameLedger/demo/"><img src="https://raw.githubusercontent.com/daredoole/GameLedger/main/docs/images/overview.webp" alt="GameLedger's home screen with recent games, weekly hours and achievements, using fictional data" width="100%" /></a>

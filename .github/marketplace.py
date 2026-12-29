@@ -28,18 +28,24 @@ def catalog():
         for entry in entries.values():
             owner, name = entry["full_name"].split("/")
             if owner.lower() == OWNER and re.fullmatch(r"[\w.-]+", name):
-                projects[name] = entry
+                projects[name] = {**entry, "category": category}
     if not projects:
         raise ValueError("No Marketplace projects found")
     return projects
 
 
 def downloads(name, entry):
-    # Count integration packages only, excluding APKs, checksums and helper files.
-    domain = entry.get("domain")
-    if not domain:
-        return None
-    package = re.compile(re.escape(domain) + r"(?:-v?\d[\w.+-]*)?\.zip", re.I)
+    # Match the published package, excluding unrelated assets like APKs and checksums.
+    extensions = {
+        "integration": "zip",
+        "plugin": "js|zip",
+        "theme": "yaml|yml|zip",
+        "template": "jinja|jinja2|zip",
+    }
+    stems = {name, entry.get("domain") or name}
+    names = "|".join(re.escape(stem.replace("_", "-")).replace(r"\-", "[-_]") for stem in sorted(stems))
+    suffix = extensions[entry["category"]]
+    package = re.compile(rf"(?:{names})(?:-v?\d[\w.+-]*)?\.(?:{suffix})", re.I)
     page = 1
     counts = []
     while True:
@@ -57,6 +63,10 @@ def downloads(name, entry):
         page += 1
 
 
+def label(value):
+    return "—" if value is None else f"{value:,}"
+
+
 def card(rows, total, light, compact):
     if light:
         bg, end, border, ink, teal, blue = (
@@ -72,7 +82,7 @@ def card(rows, total, light, compact):
     left = 25 if compact else 420
     top = height - chart_height + (chart_height - 32 * len(rows)) // 2 + 16
     center = 58 if compact else height // 2
-    peak = max(value for _, value in rows) or 1
+    peak = max(value or 0 for _, value in rows) or 1
     total_size = min(40, 215 // len(f"{total:,}"))
     parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
   <title id="title">Home Assistant Marketplace · {total:,} release downloads including updates and direct downloads</title>
@@ -102,23 +112,19 @@ def card(rows, total, light, compact):
         parts.append(f"""    <g transform="translate({left} {y})">
       <text y="5" font-size="{size}">{name}</text>
       <rect x="116" y="-4" width="162" height="8" rx="4" fill="{blue}" opacity=".15"/>
-      <rect x="116" y="-4" width="{162 * value / peak:.2f}" height="8" rx="4" fill="url(#bar)"/>
-      <text x="339" y="5" text-anchor="end">{value:,}</text>
+      <rect x="116" y="-4" width="{162 * (value or 0) / peak:.2f}" height="8" rx="4" fill="url(#bar)"/>
+      <text x="339" y="5" text-anchor="end">{label(value)}</text>
     </g>""")
     return "\n".join(parts) + "\n  </g>\n</svg>\n"
 
 
 def render(projects):
-    rows = []
-    for name, entry in projects.items():
-        count = downloads(name, entry)
-        if count is not None:
-            rows.append((name, count))
-    if not rows:
-        raise ValueError("No release ZIP counts available")
-    rows.sort(key=lambda item: (-item[1], item[0]))
-    total = sum(count for _, count in rows)
-    summary = ", ".join(f"{name} {count:,}" for name, count in rows)
+    rows = [(name, downloads(name, entry)) for name, entry in projects.items()]
+    if all(count is None for _, count in rows):
+        raise ValueError("No release counts available")
+    rows.sort(key=lambda item: (item[1] is None, -(item[1] or 0), item[0]))
+    total = sum(count or 0 for _, count in rows)
+    summary = ", ".join(f"{name} {label(count)}" for name, count in rows)
     alt = f"Home Assistant Marketplace · {total:,} release downloads including updates and direct downloads. {summary}."
     lines = ['<p align="center">', '  <picture>']
     for compact in (True, False):

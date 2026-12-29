@@ -10,21 +10,24 @@
   <a href="https://daredoole.github.io/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/core-stack-light.svg"/><img src="./assets/core-stack.svg" alt="Core stack — SQL, LookML, Python, BI, QA, VW/Audi retrofits, Linux and diagnostics" width="390" /></picture></a>
 </p>
 
+<!-- marketplace:start -->
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="./assets/marketplace-mobile-light.svg" />
+    <source media="(max-width: 680px)" srcset="./assets/marketplace-mobile.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/marketplace-light.svg" />
+    <img src="./assets/marketplace.svg" alt="Home Assistant Marketplace · 729 release downloads including updates and direct downloads. RoomCall 473, GameLedger 202, PatchPanel 54." />
+  </picture>
+</p>
+
+<!-- marketplace:end -->
+
 I build data systems, software, and occasionally things that void warranties.
 
 I work in business intelligence and data engineering: SQL, LookML, backend logic, QA, and making slow queries fast. Off the clock I write Linux software, run a homelab and calibrate speakers.
 
 **[Portfolio](https://daredoole.github.io/)** | [My day job](https://daredoole.github.io/day-job/)
-
-<!-- marketplace:start -->
-
-## Home Assistant Marketplace
-
-My integrations have **729 downloads** across all releases, including updates and direct GitHub downloads.
-
-[RoomCall](https://github.com/daredoole/RoomCall/releases) **473** | [GameLedger](https://github.com/daredoole/GameLedger/releases) **202** | [PatchPanel](https://github.com/daredoole/PatchPanel/releases) **54**
-
-<!-- marketplace:end -->
 
 ## GameLedger
 

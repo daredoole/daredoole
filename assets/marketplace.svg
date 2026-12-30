@@ -16,21 +16,21 @@
     <text x="25" y="31" font-size="18" fill="#7BE6DC">Home Assistant Marketplace</text>
     <path stroke="#344D70" d="M25 212H759 M392 50V193"/>
     <g transform="translate(25 42)">
-      <title>Release downloads · Dec 29 · 15:03 UTC to Dec 30 · 07:12 UTC · 729 to 732</title>
+      <title>Release downloads · Dec 29 · 15:03 UTC to Dec 30 · 09:38 UTC · 729 to 732</title>
       <path transform="translate(2 11)" d="M10 1V14M4 8L10 14 16 8M1 14V19H19V14" fill="none" stroke="#7BE6DC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <text x="32" y="26">Release downloads</text>
       <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#7BE6DC">732</text>
       <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
-      <path d="M8 110.00L183.54 58.00L332.00 58.00V120H8Z" fill="url(#downloads)"/>
-      <path d="M8 110.00L183.54 58.00L332.00 58.00" stroke="#7BE6DC" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <g fill="#7BE6DC"><circle cx="8.00" cy="110.00" r="3"/><circle cx="183.54" cy="58.00" r="3"/>
+      <path d="M8 110.00L160.56 58.00L289.57 58.00L332.00 58.00V120H8Z" fill="url(#downloads)"/>
+      <path d="M8 110.00L160.56 58.00L289.57 58.00L332.00 58.00" stroke="#7BE6DC" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="#7BE6DC"><circle cx="8.00" cy="110.00" r="3"/><circle cx="160.56" cy="58.00" r="3"/><circle cx="289.57" cy="58.00" r="3"/>
         <circle cx="332" cy="58.00" r="9" opacity=".2"/>
         <circle cx="332" cy="58.00" r="4"/>
         <text x="8" y="101.00" font-size="12">729</text>
       </g>
       <g font-size="12" opacity=".85">
         <text x="0" y="140">Dec 29 · 15:03 UTC</text>
-        <text x="340" y="140" text-anchor="end">Dec 30 · 07:12 UTC</text>
+        <text x="340" y="140" text-anchor="end">Dec 30 · 09:38 UTC</text>
       </g>
     </g>
     <g transform="translate(419 42)">
@@ -39,9 +39,9 @@
       <text x="32" y="26">GitHub stars</text>
       <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#FFCA72">2</text>
       <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
-      <path d="M8 110.00H41.18V84.00H145.79V58.00H332.00V58.00V120H8Z" fill="url(#stars)"/>
-      <path d="M8 110.00H41.18V84.00H145.79V58.00H332.00V58.00" stroke="#FFCA72" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <g fill="#FFCA72"><circle cx="8.00" cy="110.00" r="3"/><circle cx="41.18" cy="84.00" r="3"/><circle cx="145.79" cy="58.00" r="3"/>
+      <path d="M8 110.00H41.14V84.00H145.59V58.00H331.53V58.00H332.00V58.00V120H8Z" fill="url(#stars)"/>
+      <path d="M8 110.00H41.14V84.00H145.59V58.00H331.53V58.00H332.00V58.00" stroke="#FFCA72" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="#FFCA72"><circle cx="8.00" cy="110.00" r="3"/><circle cx="41.14" cy="84.00" r="3"/><circle cx="145.59" cy="58.00" r="3"/><circle cx="331.53" cy="58.00" r="3"/>
         <circle cx="332" cy="58.00" r="9" opacity=".2"/>
         <circle cx="332" cy="58.00" r="4"/>
         <text x="8" y="101.00" font-size="12">0</text>

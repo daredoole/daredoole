@@ -1,5 +1,6 @@
 """Refresh the profile from the public Marketplace catalog and GitHub releases."""
 
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -67,71 +68,134 @@ def label(value):
     return "—" if value is None else f"{value:,}"
 
 
-def card(rows, total, light, compact):
+HISTORY = Path(".github/marketplace-history.json")
+STAMP = "%Y-%m-%dT%H:%MZ"
+
+
+def timeline(history, now, value):
+    # Keep the latest reading per UTC eight-hour window, matching the workflow.
+    for key in list(history):
+        previous = datetime.strptime(key, STAMP)
+        if previous.date() == now.date() and previous.hour // 8 == now.hour // 8:
+            del history[key]
+    history[now.strftime(STAMP)] = value
+    return sorted((datetime.strptime(key, STAMP), count) for key, count in history.items()
+                  if datetime.strptime(key, STAMP) >= now - timedelta(days=90))
+
+
+def plot(metric, points, color, x, y):
+    start, end = points[0][0], points[-1][0]
+    low, high = min(v for _, v in points), max(v for _, v in points)
+    if low == high:
+        low = 0
+    scale = max(1, high - low)
+    span = max(1, (end - start).total_seconds())
+    coords = [(8 + 324 * (t - start).total_seconds() / span, 110 - 52 * (v - low) / scale)
+              for t, v in points]
+    path = f"M8 {coords[0][1]:.2f}"
+    for px, py in coords[1:]:
+        path += f"H{px:.2f}V{py:.2f}" if metric == "stars" else f"L{px:.2f} {py:.2f}"
+    stamp = "%b %-d · %H:%M UTC" if end - start < timedelta(days=2) else "%b %-d"
+    icon = ("M10 1V14M4 8L10 14 16 8M1 14V19H19V14" if metric == "downloads" else
+            "M10 1L13 7 20 8 15 13 16 20 10 17 4 20 5 13 0 8 7 7Z")
+    title = "Release downloads" if metric == "downloads" else "GitHub stars"
+    last = coords[-1][1]
+    marks = "".join(f'<circle cx="{px:.2f}" cy="{py:.2f}" r="3"/>'
+                    for px, py in coords[:-1]) if len(points) <= 16 else ""
+    return f"""    <g transform="translate({x} {y})">
+      <title>{title} · {start:{stamp}} to {end:{stamp}} · {points[0][1]:,} to {points[-1][1]:,}</title>
+      <path transform="translate(2 11)" d="{icon}" fill="none" stroke="{color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="32" y="26">{title}</text>
+      <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="{color}">{points[-1][1]:,}</text>
+      <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
+      <path d="{path}V120H8Z" fill="url(#{metric})"/>
+      <path d="{path}" stroke="{color}" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="{color}">{marks}
+        <circle cx="332" cy="{last:.2f}" r="9" opacity=".2"/>
+        <circle cx="332" cy="{last:.2f}" r="4"/>
+        <text x="8" y="{coords[0][1]-9:.2f}" font-size="12">{points[0][1]:,}</text>
+      </g>
+      <g font-size="12" opacity=".85">
+        <text x="0" y="140">{start:{stamp}}</text>
+        <text x="340" y="140" text-anchor="end">{end:{stamp}}</text>
+      </g>
+    </g>"""
+
+
+def card(rows, series, alt, light, compact):
     if light:
-        bg, end, border, ink, teal, blue = (
-            "#F5FBFF", "#DCEBFF", "#A9C6DF", "#162948", "#006D70", "#435CCA"
+        bg, end, border, ink, teal, gold = (
+            "#F5FBFF", "#DCEBFF", "#A9C6DF", "#162948", "#006D70", "#955300"
         )
     else:
-        bg, end, border, ink, teal, blue = (
-            "#0B1428", "#162948", "#344D70", "#E0EBFF", "#7BE6DC", "#91AAFF"
+        bg, end, border, ink, teal, gold = (
+            "#0B1428", "#162948", "#344D70", "#E0EBFF", "#7BE6DC", "#FFCA72"
         )
     width = 390 if compact else 784
-    chart_height = max(128, 32 * len(rows) + 32)
-    height = chart_height + (108 if compact else 0)
-    left = 25 if compact else 420
-    top = height - chart_height + (chart_height - 32 * len(rows)) // 2 + 16
-    center = 58 if compact else height // 2
-    peak = max(value or 0 for _, value in rows) or 1
-    total_size = min(40, 215 // len(f"{total:,}"))
+    top = 372 if compact else 212
+    height = top + 48 + 28 * len(rows)
+    peak = max(count or 0 for _, count, _ in rows) or 1
+    bar = width - 280
     parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title">
-  <title id="title">Home Assistant Marketplace · {total:,} release downloads including updates and direct downloads</title>
+  <title id="title">{alt}</title>
   <defs>
     <linearGradient id="panel" x2="100%" y2="45%">
       <stop stop-color="{bg}"/><stop offset="1" stop-color="{end}"/>
     </linearGradient>
-    <linearGradient id="bar">
-      <stop stop-color="{blue}"/><stop offset="1" stop-color="{teal}"/>
+    <linearGradient id="downloads" x2="0" y2="1">
+      <stop stop-color="{teal}" stop-opacity=".32"/><stop offset="1" stop-color="{teal}" stop-opacity=".02"/>
+    </linearGradient>
+    <linearGradient id="stars" x2="0" y2="1">
+      <stop stop-color="{gold}" stop-opacity=".32"/><stop offset="1" stop-color="{gold}" stop-opacity=".02"/>
     </linearGradient>
   </defs>
   <rect x=".5" y=".5" width="{width-1}" height="{height-1}" rx="14" fill="url(#panel)" stroke="{border}"/>
-  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="{ink}">
-    <text x="25" y="{center-25}" font-size="18" fill="{teal}">Home Assistant Marketplace</text>
-    <text x="24" y="{center+29}"><tspan font-size="{total_size}" font-weight="700">{total:,}</tspan><tspan dx="12">release downloads</tspan></text>
-    <g transform="translate(329 {center-11})" stroke="{blue}" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <path d="M0 18 20 0l20 18v22H0Z M20 40V16m0 15-10-8m10 8 10-8"/>
-      <g fill="{bg}"><circle cx="20" cy="15" r="3"/><circle cx="10" cy="22" r="3"/><circle cx="30" cy="22" r="3"/></g>
+  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="600" fill="{ink}" color="{ink}">
+    <text x="25" y="31" font-size="18" fill="{teal}">Home Assistant Marketplace</text>
+    <path stroke="{border}" d="M25 {top}H{width-25} {'M25 201H365' if compact else 'M392 50V193'}"/>
+{plot("downloads", series["downloads"], teal, 25, 42)}
+{plot("stars", series["stars"], gold, 25 if compact else 419, 202 if compact else 42)}
+    <g font-size="12" opacity=".8" transform="translate(0 {top+21})">
+      <text x="25">Project</text>
+      <text x="{width-86}" text-anchor="end">Downloads</text>
+      <text x="{width-25}" text-anchor="end">Stars</text>
     </g>"""]
-    if compact:
-        parts.append(f'    <path stroke="{border}" d="M25 108H365"/>')
-    else:
-        parts.append(f'    <path stroke="{border}" d="M392 22V{height-22}"/>')
-    for i, (name, value) in enumerate(rows):
-        y = top + i * 32
-        size = min(14, 165 // len(name))
-        parts.append(f"""    <g transform="translate({left} {y})">
-      <text y="5" font-size="{size}">{name}</text>
-      <rect x="116" y="-4" width="162" height="8" rx="4" fill="{blue}" opacity=".15"/>
-      <rect x="116" y="-4" width="{162 * (value or 0) / peak:.2f}" height="8" rx="4" fill="url(#bar)"/>
-      <text x="339" y="5" text-anchor="end">{label(value)}</text>
+    for i, (name, count, stars) in enumerate(rows):
+        parts.append(f"""    <g transform="translate(0 {top+47+i*28})">
+      <text x="25" font-size="{min(14, 143 // len(name))}">{name}</text>
+      <rect x="135" y="-8" width="{bar}" height="6" rx="3" fill="{teal}" opacity=".15"/>
+      <rect x="135" y="-8" width="{bar*(count or 0)/peak:.2f}" height="6" rx="3" fill="{teal}"/>
+      <text x="{width-86}" text-anchor="end">{label(count)}</text>
+      <text x="{width-25}" text-anchor="end" fill="{gold}">{stars:,}</text>
     </g>""")
     return "\n".join(parts) + "\n  </g>\n</svg>\n"
 
 
 def render(projects):
-    rows = [(name, downloads(name, entry)) for name, entry in projects.items()]
-    if all(count is None for _, count in rows):
+    rows = [(name, downloads(name, entry),
+             fetch(f"https://api.github.com/repos/{OWNER}/{name}")["stargazers_count"])
+            for name, entry in projects.items()]
+    if all(count is None for _, count, _ in rows):
         raise ValueError("No release counts available")
     rows.sort(key=lambda item: (item[1] is None, -(item[1] or 0), item[0]))
-    total = sum(count or 0 for _, count in rows)
-    summary = ", ".join(f"{name} {label(count)}" for name, count in rows)
-    alt = f"Home Assistant Marketplace · {total:,} release downloads including updates and direct downloads. {summary}."
+    total = sum(count or 0 for _, count, _ in rows)
+    stars = sum(value for _, _, value in rows)
+    # Initial downloads from 6c74912 and 2fdf9d7. Earlier stars reconstructed
+    # from RoomCall creation and current stargazers' starred_at timestamps.
+    history = json.loads(HISTORY.read_text())
+    now = datetime.now(timezone.utc).replace(tzinfo=None, second=0, microsecond=0)
+    series = {key: timeline(history[key], now, value)
+              for key, value in (("downloads", total), ("stars", stars))}
+    summary = ", ".join(f"{name} {label(count)} downloads and {value} stars"
+                        for name, count, value in rows)
+    alt = (f"Home Assistant Marketplace · {total:,} release downloads including updates "
+           f"and direct downloads, {stars:,} GitHub stars. {summary}.")
     lines = ['<p align="center">', '  <picture>']
     for compact in (True, False):
         for light in (True, False):
             suffix = ("-mobile" if compact else "") + ("-light" if light else "")
             path = Path(f"assets/marketplace{suffix}.svg")
-            path.write_text(card(rows, total, light, compact))
+            path.write_text(card(rows, series, alt, light, compact))
             media = []
             if compact:
                 media.append("(max-width: 680px)")
@@ -141,6 +205,7 @@ def render(projects):
                 lines.append(f'    <source media="{" and ".join(media)}" srcset="./{path}" />')
             else:
                 lines.append(f'    <img src="./{path}" alt="{alt}" />')
+    HISTORY.write_text(json.dumps(history, indent=2) + "\n")
     return "\n".join(lines + ["  </picture>", "</p>"])
 
 

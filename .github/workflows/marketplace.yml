@@ -1,4 +1,4 @@
-name: Refresh Marketplace downloads
+name: Refresh Marketplace downloads and stars
 
 on:
   schedule:
@@ -19,9 +19,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       - name: Publish changed counts
         run: |
-          git add README.md assets/marketplace*.svg
+          git add .github/marketplace-history.json README.md assets/marketplace*.svg
           if git diff --cached --quiet; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh Marketplace downloads'
+          git commit -m 'Refresh Marketplace downloads and stars'
           git push

@@ -16,39 +16,39 @@
     <text x="25" y="31" font-size="18" fill="#7BE6DC">Home Assistant Marketplace</text>
     <path stroke="#344D70" d="M25 372H365 M25 201H365"/>
     <g transform="translate(25 42)">
-      <title>Release downloads · Dec 29 · 15:03 UTC to Dec 30 · 23:50 UTC · 729 to 738</title>
+      <title>Release downloads · Dec 29 · 15:03 UTC to Dec 31 · 09:38 UTC · 729 to 738</title>
       <path transform="translate(2 11)" d="M10 1V14M4 8L10 14 16 8M1 14V19H19V14" fill="none" stroke="#7BE6DC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <text x="32" y="26">Release downloads</text>
       <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#7BE6DC">738</text>
       <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
-      <path d="M8 110.00L94.48 92.67L167.61 92.67L191.66 92.67L332.00 58.00V120H8Z" fill="url(#downloads)"/>
-      <path d="M8 110.00L94.48 92.67L167.61 92.67L191.66 92.67L332.00 58.00" stroke="#7BE6DC" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <g fill="#7BE6DC"><circle cx="8.00" cy="110.00" r="3"/><circle cx="94.48" cy="92.67" r="3"/><circle cx="167.61" cy="92.67" r="3"/><circle cx="191.66" cy="92.67" r="3"/>
+      <path d="M8 110.00L74.58 92.67L130.88 92.67L149.39 92.67L257.44 58.00L332.00 58.00V120H8Z" fill="url(#downloads)"/>
+      <path d="M8 110.00L74.58 92.67L130.88 92.67L149.39 92.67L257.44 58.00L332.00 58.00" stroke="#7BE6DC" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="#7BE6DC"><circle cx="8.00" cy="110.00" r="3"/><circle cx="74.58" cy="92.67" r="3"/><circle cx="130.88" cy="92.67" r="3"/><circle cx="149.39" cy="92.67" r="3"/><circle cx="257.44" cy="58.00" r="3"/>
         <circle cx="332" cy="58.00" r="9" opacity=".2"/>
         <circle cx="332" cy="58.00" r="4"/>
         <text x="8" y="101.00" font-size="12">729</text>
       </g>
       <g font-size="12" opacity=".85">
         <text x="0" y="140">Dec 29 · 15:03 UTC</text>
-        <text x="340" y="140" text-anchor="end">Dec 30 · 23:50 UTC</text>
+        <text x="340" y="140" text-anchor="end">Dec 31 · 09:38 UTC</text>
       </g>
     </g>
     <g transform="translate(25 202)">
-      <title>GitHub stars · Oct 20 to Dec 30 · 0 to 2</title>
+      <title>GitHub stars · Oct 20 to Dec 31 · 0 to 2</title>
       <path transform="translate(2 11)" d="M10 1L13 7 20 8 15 13 16 20 10 17 4 20 5 13 0 8 7 7Z" fill="none" stroke="#FFCA72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <text x="32" y="26">GitHub stars</text>
       <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#FFCA72">2</text>
       <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
-      <path d="M8 110.00H40.86V84.00H144.45V58.00H328.84V58.00H329.30V58.00H332.00V58.00V120H8Z" fill="url(#stars)"/>
-      <path d="M8 110.00H40.86V84.00H144.45V58.00H328.84V58.00H329.30V58.00H332.00V58.00" stroke="#FFCA72" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <g fill="#FFCA72"><circle cx="8.00" cy="110.00" r="3"/><circle cx="40.86" cy="84.00" r="3"/><circle cx="144.45" cy="58.00" r="3"/><circle cx="328.84" cy="58.00" r="3"/><circle cx="329.30" cy="58.00" r="3"/>
+      <path d="M8 110.00H40.67V84.00H143.67V58.00H327.01V58.00H327.47V58.00H330.15V58.00H332.00V58.00V120H8Z" fill="url(#stars)"/>
+      <path d="M8 110.00H40.67V84.00H143.67V58.00H327.01V58.00H327.47V58.00H330.15V58.00H332.00V58.00" stroke="#FFCA72" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="#FFCA72"><circle cx="8.00" cy="110.00" r="3"/><circle cx="40.67" cy="84.00" r="3"/><circle cx="143.67" cy="58.00" r="3"/><circle cx="327.01" cy="58.00" r="3"/><circle cx="327.47" cy="58.00" r="3"/><circle cx="330.15" cy="58.00" r="3"/>
         <circle cx="332" cy="58.00" r="9" opacity=".2"/>
         <circle cx="332" cy="58.00" r="4"/>
         <text x="8" y="101.00" font-size="12">0</text>
       </g>
       <g font-size="12" opacity=".85">
         <text x="0" y="140">Oct 20</text>
-        <text x="340" y="140" text-anchor="end">Dec 30</text>
+        <text x="340" y="140" text-anchor="end">Dec 31</text>
       </g>
     </g>
     <g font-size="12" opacity=".8" transform="translate(0 393)">

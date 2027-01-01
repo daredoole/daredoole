@@ -17,7 +17,7 @@
     <source media="(max-width: 680px) and (prefers-color-scheme: light)" srcset="./assets/marketplace-mobile-light.svg" />
     <source media="(max-width: 680px)" srcset="./assets/marketplace-mobile.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/marketplace-light.svg" />
-    <img src="./assets/marketplace.svg" alt="Home Assistant Marketplace · 749 release downloads including updates and direct downloads, 2 GitHub stars. RoomCall 477 downloads and 2 stars, GameLedger 217 downloads and 0 stars, PatchPanel 55 downloads and 0 stars." />
+    <img src="./assets/marketplace.svg" alt="Home Assistant Marketplace · 751 release downloads including updates and direct downloads, 2 GitHub stars. RoomCall 478 downloads and 2 stars, GameLedger 218 downloads and 0 stars, PatchPanel 55 downloads and 0 stars." />
   </picture>
 </p>
 

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="784" height="344" viewBox="0 0 784 344" role="img" aria-labelledby="title">
-  <title id="title">Home Assistant Marketplace · 752 release downloads including updates and direct downloads, 2 GitHub stars. RoomCall 479 downloads and 2 stars, GameLedger 218 downloads and 0 stars, PatchPanel 55 downloads and 0 stars.</title>
+  <title id="title">Home Assistant Marketplace · 755 release downloads including updates and direct downloads, 2 GitHub stars. RoomCall 481 downloads and 2 stars, GameLedger 219 downloads and 0 stars, PatchPanel 55 downloads and 0 stars.</title>
   <defs>
     <linearGradient id="panel" x2="100%" y2="45%">
       <stop stop-color="#0B1428"/><stop offset="1" stop-color="#162948"/>
@@ -16,14 +16,14 @@
     <text x="25" y="31" font-size="18" fill="#7BE6DC">Home Assistant Marketplace</text>
     <path stroke="#344D70" d="M25 212H759 M392 50V193"/>
     <g transform="translate(25 42)">
-      <title>Release downloads · Dec 29 to Jan 2 · 729 to 752</title>
+      <title>Release downloads · Dec 29 to Jan 2 · 729 to 755</title>
       <path transform="translate(2 11)" d="M10 1V14M4 8L10 14 16 8M1 14V19H19V14" fill="none" stroke="#7BE6DC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
       <text x="32" y="26">Release downloads</text>
-      <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#7BE6DC">752</text>
+      <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#7BE6DC">755</text>
       <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
-      <path d="M8 110.00L39.38 103.22L65.91 103.22L74.64 103.22L125.56 89.65L160.71 89.65L211.39 76.09L247.91 71.57L298.05 60.26L332.00 58.00V120H8Z" fill="url(#downloads)"/>
-      <path d="M8 110.00L39.38 103.22L65.91 103.22L74.64 103.22L125.56 89.65L160.71 89.65L211.39 76.09L247.91 71.57L298.05 60.26L332.00 58.00" stroke="#7BE6DC" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <g fill="#7BE6DC"><circle cx="8.00" cy="110.00" r="3"/><circle cx="39.38" cy="103.22" r="3"/><circle cx="65.91" cy="103.22" r="3"/><circle cx="74.64" cy="103.22" r="3"/><circle cx="125.56" cy="89.65" r="3"/><circle cx="160.71" cy="89.65" r="3"/><circle cx="211.39" cy="76.09" r="3"/><circle cx="247.91" cy="71.57" r="3"/><circle cx="298.05" cy="60.26" r="3"/>
+      <path d="M8 110.00L36.95 104.00L61.44 104.00L69.49 104.00L116.48 92.00L148.91 92.00L195.67 80.00L229.37 76.00L275.64 66.00L306.96 64.00L332.00 58.00V120H8Z" fill="url(#downloads)"/>
+      <path d="M8 110.00L36.95 104.00L61.44 104.00L69.49 104.00L116.48 92.00L148.91 92.00L195.67 80.00L229.37 76.00L275.64 66.00L306.96 64.00L332.00 58.00" stroke="#7BE6DC" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="#7BE6DC"><circle cx="8.00" cy="110.00" r="3"/><circle cx="36.95" cy="104.00" r="3"/><circle cx="61.44" cy="104.00" r="3"/><circle cx="69.49" cy="104.00" r="3"/><circle cx="116.48" cy="92.00" r="3"/><circle cx="148.91" cy="92.00" r="3"/><circle cx="195.67" cy="80.00" r="3"/><circle cx="229.37" cy="76.00" r="3"/><circle cx="275.64" cy="66.00" r="3"/><circle cx="306.96" cy="64.00" r="3"/>
         <circle cx="332" cy="58.00" r="9" opacity=".2"/>
         <circle cx="332" cy="58.00" r="4"/>
         <text x="8" y="101.00" font-size="12">729</text>
@@ -39,9 +39,9 @@
       <text x="32" y="26">GitHub stars</text>
       <text x="340" y="32" font-size="34" font-weight="700" text-anchor="end" fill="#FFCA72">2</text>
       <path d="M8 58H332M8 84H332M8 110H332" stroke="currentColor" opacity=".2" stroke-dasharray="3 5"/>
-      <path d="M8 110.00H39.79V84.00H140.00V58.00H318.37V58.00H318.82V58.00H321.43V58.00H323.23V58.00H325.82V58.00H327.69V58.00H330.26V58.00H332.00V58.00V120H8Z" fill="url(#stars)"/>
-      <path d="M8 110.00H39.79V84.00H140.00V58.00H318.37V58.00H318.82V58.00H321.43V58.00H323.23V58.00H325.82V58.00H327.69V58.00H330.26V58.00H332.00V58.00" stroke="#FFCA72" stroke-width="3" stroke-linejoin="round" fill="none"/>
-      <g fill="#FFCA72"><circle cx="8.00" cy="110.00" r="3"/><circle cx="39.79" cy="84.00" r="3"/><circle cx="140.00" cy="58.00" r="3"/><circle cx="318.37" cy="58.00" r="3"/><circle cx="318.82" cy="58.00" r="3"/><circle cx="321.43" cy="58.00" r="3"/><circle cx="323.23" cy="58.00" r="3"/><circle cx="325.82" cy="58.00" r="3"/><circle cx="327.69" cy="58.00" r="3"/><circle cx="330.26" cy="58.00" r="3"/>
+      <path d="M8 110.00H39.65V84.00H139.43V58.00H317.05V58.00H317.49V58.00H320.09V58.00H321.88V58.00H324.47V58.00H326.33V58.00H328.89V58.00H330.62V58.00H332.00V58.00V120H8Z" fill="url(#stars)"/>
+      <path d="M8 110.00H39.65V84.00H139.43V58.00H317.05V58.00H317.49V58.00H320.09V58.00H321.88V58.00H324.47V58.00H326.33V58.00H328.89V58.00H330.62V58.00H332.00V58.00" stroke="#FFCA72" stroke-width="3" stroke-linejoin="round" fill="none"/>
+      <g fill="#FFCA72"><circle cx="8.00" cy="110.00" r="3"/><circle cx="39.65" cy="84.00" r="3"/><circle cx="139.43" cy="58.00" r="3"/><circle cx="317.05" cy="58.00" r="3"/><circle cx="317.49" cy="58.00" r="3"/><circle cx="320.09" cy="58.00" r="3"/><circle cx="321.88" cy="58.00" r="3"/><circle cx="324.47" cy="58.00" r="3"/><circle cx="326.33" cy="58.00" r="3"/><circle cx="328.89" cy="58.00" r="3"/><circle cx="330.62" cy="58.00" r="3"/>
         <circle cx="332" cy="58.00" r="9" opacity=".2"/>
         <circle cx="332" cy="58.00" r="4"/>
         <text x="8" y="101.00" font-size="12">0</text>
@@ -60,20 +60,20 @@
       <text x="25" font-size="14">RoomCall</text>
       <rect x="135" y="-8" width="504" height="6" rx="3" fill="#7BE6DC" opacity=".15"/>
       <rect x="135" y="-8" width="504.00" height="6" rx="3" fill="#7BE6DC"/>
-      <text x="698" text-anchor="end">479</text>
+      <text x="698" text-anchor="end">481</text>
       <text x="759" text-anchor="end" fill="#FFCA72">2</text>
     </g>
     <g transform="translate(0 287)">
       <text x="25" font-size="14">GameLedger</text>
       <rect x="135" y="-8" width="504" height="6" rx="3" fill="#7BE6DC" opacity=".15"/>
-      <rect x="135" y="-8" width="229.38" height="6" rx="3" fill="#7BE6DC"/>
-      <text x="698" text-anchor="end">218</text>
+      <rect x="135" y="-8" width="229.47" height="6" rx="3" fill="#7BE6DC"/>
+      <text x="698" text-anchor="end">219</text>
       <text x="759" text-anchor="end" fill="#FFCA72">0</text>
     </g>
     <g transform="translate(0 315)">
       <text x="25" font-size="14">PatchPanel</text>
       <rect x="135" y="-8" width="504" height="6" rx="3" fill="#7BE6DC" opacity=".15"/>
-      <rect x="135" y="-8" width="57.87" height="6" rx="3" fill="#7BE6DC"/>
+      <rect x="135" y="-8" width="57.63" height="6" rx="3" fill="#7BE6DC"/>
       <text x="698" text-anchor="end">55</text>
       <text x="759" text-anchor="end" fill="#FFCA72">0</text>
     </g>
